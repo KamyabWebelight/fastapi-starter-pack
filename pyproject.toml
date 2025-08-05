@@ -30,8 +30,10 @@ pymupdf = "^1.26.3"
 json-repair = "^0.47.8"
 pytz = "^2025.2"
 python-ulid = "^3.0.0"
-authlib = "^1.6.1"
-itsdangerous = "^2.2.0"
+authlib = "^1.2.1"
+itsdangerous = "^2.1.2"
+celery = "^5.5.3"
+sentry-sdk = "^2.34.1"
 
 [tool.poetry.group.dev.dependencies]
 black = "^24.4.2"
